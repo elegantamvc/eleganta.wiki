@@ -24,14 +24,33 @@ Just like our `init` command just specify the name of the new model you want and
 -$ eleganta model foo
 ```
 
-This command will make a new model file called `foo.js` in the `models` folder. This file will contains all the basics need for setting up a model in Eleganta.
+This command will make a new model file called `foo.js` in the `models` folder. This file will contains all the basics needed for setting up a model in Eleganta.
 
 ```Javascript
 const Model = require('eleganta').Model;
 
 class Foo extends Model {
     constructor() {
+        //Specify your properties here...
+    }
+}
+```
 
+###Controllers
+You'll start to find that allot of the commands are very strait forward and have the same format.
+```
+-$ cd myapp
+-$ eleganta controller foo
+```
+
+This command will make a new controller file called `foo.js` in the `controllers` folder. This file will contains all the basics needed for setting up a controller in Eleganta.
+
+```Javascript
+const Controller = require('eleganta').Controller;
+
+class Foo extends Model {
+    index() {
+     //Your code here...
     }
 }
 ```
