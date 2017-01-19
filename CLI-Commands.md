@@ -21,7 +21,7 @@ Okay, now that we know the basics, let's move on building things. Let's start by
 Just like our `init` command just specify the name of the new model you want and you'll be well on your way
 ```
 -$ cd myapp
--$ eleganta model foo
+-$ eleganta make model foo
 ```
 
 This command will make a new model file called `foo.js` in the `models` folder. This file will contains all the basics needed for setting up a model in Eleganta.
@@ -41,7 +41,7 @@ class Foo extends Model {
 You'll start to find that allot of the commands are very strait forward and have the same format.
 ```
 -$ cd myapp
--$ eleganta controller foo
+-$ eleganta make controller foo
 ```
 
 This command will make a new controller file called `foo.js` in the `controllers` folder. This file will contains all the basics needed for setting up a controller in Eleganta.
